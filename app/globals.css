@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue500: #3182f6;
+  --color-blue600: #2272eb;
+  --color-blue50: #e8f3ff;
+  --color-grey50: #f9fafb;
+  --color-grey100: #f2f4f6;
+  --color-grey200: #e5e8eb;
+  --color-grey300: #d1d6db;
+  --color-grey400: #b0b8c1;
+  --color-grey500: #8b95a1;
+  --color-grey600: #6b7684;
+  --color-grey700: #4e5968;
+  --color-grey800: #333d4b;
+  --color-grey900: #191f28;
+  --color-green500: #03b26c;
+  --color-red500: #f04452;
+
+  --font-sans: "Toss Product Sans", "Tossface", "SF Pro KR", "SF Pro Display", -apple-system,
+    BlinkMacSystemFont, "Basier Square", "Apple SD Gothic Neo", Roboto, "Noto Sans KR", sans-serif;
+
+  --shadow-standard: 0px 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0px 4px 12px rgba(0, 0, 0, 0.12);
+  --radius-compact: 8px;
+  --radius-standard: 12px;
+  --radius-large: 16px;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-grey600 antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .text-display-hero {
+    @apply text-[30px] font-bold leading-[40px] text-grey900;
+  }
+
+  .text-display-large {
+    @apply text-[26px] font-bold leading-[36px] text-grey900;
+  }
+
+  .text-heading {
+    @apply text-[20px] font-semibold leading-[28px] text-grey900;
+  }
+
+  .text-subtitle {
+    @apply text-base font-semibold leading-6 text-grey900;
+  }
+
+  .text-body-large {
+    @apply text-base font-normal leading-6 text-grey600;
+  }
+
+  .text-body {
+    @apply text-sm font-normal leading-[22px] text-grey600;
+  }
+
+  .text-body-small {
+    @apply text-[13px] font-normal leading-5 text-grey600;
+  }
+
+  .text-caption {
+    @apply text-xs font-normal leading-[18px] text-grey500;
+  }
+
+  .text-link {
+    @apply text-sm font-semibold text-blue600;
+  }
+
+  .card-standard {
+    @apply rounded-[var(--radius-standard)] bg-white p-5;
+    box-shadow: var(--shadow-standard);
+  }
+
+  .card-featured {
+    @apply rounded-[var(--radius-large)] bg-white p-6;
+    box-shadow: var(--shadow-standard);
+  }
+
+  .card-compact {
+    @apply rounded-[var(--radius-compact)] border border-grey200 bg-white p-3;
+  }
+
+  .section-surface {
+    @apply bg-grey50;
+  }
+
+  .device-mockup {
+    @apply mx-auto w-[280px] rounded-[var(--radius-large)] border border-grey200 bg-grey900 p-3;
+    box-shadow: var(--shadow-standard);
+  }
+
+  .device-screen {
+    @apply aspect-[9/19.5] overflow-hidden rounded-[var(--radius-compact)] bg-grey100;
+  }
+}
